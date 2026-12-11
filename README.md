@@ -1,1 +1,1 @@
-# Ethical_projects
+# ethical_projects
